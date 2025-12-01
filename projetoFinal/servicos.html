@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetSaúde - Cuidamos do Seu Amigo</title>
+    <link rel="stylesheet" href="css/style1.css">
+    
+      
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f6fa;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #0078d7;
+      color: white;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    .concluido {
+      color: green;
+      font-weight: bold;
+    }
+
+    .pendente {
+      color: red;
+      font-weight: bold;
+    }
+
+    .andamento {
+      color: orange;
+      font-weight: bold;
+    }
+  </style>
+
+
+</head>
+<body>
+<!-- cabecalho -->
+<header>
+        <!-- barra de navegação -->
+        <nav class="navbar">
+            <div class="logo">
+                <img src="imagem/PegadaIcon.png" alt="">
+                VetSaúde
+            </div>
+            <ul class="nav-links">
+                <li class="homeButton"><a href="index.html">Home</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="sobrenos.html">Sobre Nós</a></li>
+                
+            </ul>
+            <a href="agendar.php" class="actionButton" id="agendar-btn-nav">Agendar Consulta</a>
+        </nav>
+</header>
+
+    <!-- corpo do site -->
+<main>
+
+        <h1>Serviços</h1>
+
+      <!-- Tabela de vacinas -->
+
+      <h1>Cronograma de Vacinas</h1>
+  
+  <table>
+    <tr>
+      <th>Data</th>
+      <th>Medicamentos</th>
+      <th>Doutores</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>25/10/2025</td>
+      <td>Complemento Giardia </td>
+      <td>DR: Felipe</td>
+      <td class="concluido">Concluído</td>
+    </tr><tr>
+      <td>16/11/2025</td>
+      <td>Complemento Leishmaniose </td>
+      <td>DR: Gabriel</td>
+      <td class="concluido">Concluído</td>
+    </tr>
+    <tr>
+      <td>01/11/2025 Até 01/12/2025</td>
+      <td>Vacina Antirrábica </td>
+      <td>DR: Ingrid</td>
+      <td class="andamento">Em andamento</td>
+    </tr>
+    <tr>
+      <td>01/11/2025 Até 01/12/2025 </td>
+      <td>Vacina V8/V10</td>
+      <td>DR: Victor</td>
+      <td class="andamento">Em andamento</td>
+    </tr>
+    <tr>
+      <td>29/10/2025 Até 23/12/2025 </td>
+      <td>Complemento Gripe canina</td>
+      <td>DR:João</td>
+      <td class="andamento">Em andamento</td>
+    </tr>
+
+    <tr>
+      <td>02/11/2025 Até 10/12/2025</td>
+      <td>Vacina Tríplice (V3): </td>
+      <td>DR: Alex</td>
+      <td class="andamento">Em andamento</td>
+    </tr>
+    <tr>
+      <td>01/01/2026 </td>
+      <td>Vacina Quádrupla (V4)</td>
+      <td>DR: Ana</td>
+      <td class="pendente">Pendente</td>
+    </tr>
+    <tr>
+      <td>10/01/2026</td>
+      <td>Vacina Quíntupla (V5)</td>
+      <td>DR: Clara</td>
+      <td class="pendente">Pendente</td>
+    </tr>
+    <tr>
+      <td>12/01/2026</td>
+      <td>Complemento Gripe felina:</td>
+      <td>DR: Amanda</td>
+      <td class="pendente">Pendente</td>
+    </tr>
+  </table>
+
+</main>
+
+<!-- Footer Vet Saúde -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Sobre -->
+    <div class="footer-section">
+      <h3>Vet Saúde</h3>
+      <p>Cuidados de qualidade para o seu melhor amigo. Atendimento especializado e carinho com todos os pets.</p>
+    </div>
+
+    <!-- Contato -->
+    <div class="footer-section">
+      <h4>Contato</h4>
+      <p>Email: contato@vetsaude.com</p>
+      <p>Telefone: (11) 1234-5678</p>
+      <p>Endereço: Rua dos Animais, 123, São Paulo - SP</p>
+    </div>
+  </div>
+
+  <!-- Direitos -->
+  <div class="footer-bottom">
+    <p> &copy; 2025 Vet Saúde. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
